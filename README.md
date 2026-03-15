@@ -1,4 +1,4 @@
-# Analysis of song and inter-song pause duration of male blackbirds in urban vs. forest habitats, using GLM.
+# Analysis of song behaviour of male blackbirds in urban vs. forest habitats, using GLM.
 
 > Course project: Animal Behaviour Field Studies (Spring 2024) · University of Zurich · Prof. Dr. Anna Lindholm
 > <br> Project by Sophie Haldemann and Hyewon Jun
